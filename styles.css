@@ -1,1 +1,45 @@
-/* your code */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px;
+    background-color: #ffffff;
+}
+
+table {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #dcdcdc;
+    text-align: left;
+}
+
+thead {
+    background-color: #1f5a8c;
+    color: #ffffff;
+}
+
+th, td {
+    padding: 16px 20px;
+}
+
+th {
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+td {
+    color: #333333;
+    font-size: 15px;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #dddddd;
+}
